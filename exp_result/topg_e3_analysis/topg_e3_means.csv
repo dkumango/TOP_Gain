@@ -1,0 +1,13 @@
+outcome,method,mean
+Stability,TOP-Gain,0.5140617314566461
+Stability,TOP-Gain T=160,0.618659168148163
+Stability,TOP-Gain-Agg,0.5865353786544725
+Stability,Powershap,0.7590066699342745
+ROC-AUC,TOP-Gain,0.8692106637768144
+ROC-AUC,TOP-Gain T=160,0.8701061905352129
+ROC-AUC,TOP-Gain-Agg,0.8678377575492421
+ROC-AUC,Powershap,0.8676258577409391
+"Time/fold (s, median over datasets)",TOP-Gain,3.757632581392924
+"Time/fold (s, median over datasets)",TOP-Gain T=160,11.019282754262289
+"Time/fold (s, median over datasets)",TOP-Gain-Agg,12.737626107533771
+"Time/fold (s, median over datasets)",Powershap,13.31941779454549
