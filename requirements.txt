@@ -10,3 +10,8 @@ matplotlib>=3.8     # 3.10.8
 pillow>=10          # 12.1.1
 pyHSICLasso>=1.4    # 1.4.2  (HSIC-Lasso baseline)
 Boruta>=0.3         # 0.4.3  (Boruta baseline)
+# added in revision R2 (amendments A9 and A10)
+stg>=0.1.2          # 0.1.2  (STG baseline)
+torch>=2.0          # 2.11.0 (STG; MARLFS through the CAPS code)
+tqdm>=4.0           # used by the CAPS code (MARLFS)
+# Powershap and Sequential Attention run in a separate Python 3.12 environment: see topg_requirements_py312.txt
