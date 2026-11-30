@@ -1,0 +1,19 @@
+outcome,method,mean
+Stability,TOP-Gain T=40,0.5140617314566461
+Stability,TOP-Gain T=80,0.5662333521587146
+Stability,TOP-Gain T=160,0.618659168148163
+Stability,Net gain T=40,0.4488439204831834
+Stability,Net gain T=80,0.49605972578925217
+Stability,Net gain T=160,0.536346026331818
+ROC-AUC,TOP-Gain T=40,0.8692106637768144
+ROC-AUC,TOP-Gain T=80,0.8701330931470408
+ROC-AUC,TOP-Gain T=160,0.8701061905352129
+ROC-AUC,Net gain T=40,0.8654619963074636
+ROC-AUC,Net gain T=80,0.8656350057755098
+ROC-AUC,Net gain T=160,0.865202156762381
+"Time/fold (s, median over datasets)",TOP-Gain T=40,3.757632581392924
+"Time/fold (s, median over datasets)",TOP-Gain T=80,5.69264756043752
+"Time/fold (s, median over datasets)",TOP-Gain T=160,11.019282754262289
+"Time/fold (s, median over datasets)",Net gain T=40,3.0315035263697303
+"Time/fold (s, median over datasets)",Net gain T=80,8.756407181421917
+"Time/fold (s, median over datasets)",Net gain T=160,17.505909387270613
