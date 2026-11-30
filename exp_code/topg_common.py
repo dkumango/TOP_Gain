@@ -122,8 +122,16 @@ def load_bio_dataset(name: str, dataset_id: int, impute_numeric: bool = True) ->
         X_df[num_cols] = num_imp.fit_transform(X_df[num_cols])
 
     if cat_cols:
-        cat_imp = SimpleImputer(strategy="most_frequent")
-        X_df[cat_cols] = cat_imp.fit_transform(X_df[cat_cols].astype(str))
+        # (TOPG fix 2026-11-26) missing categories are imputed with the most frequent category, independently of the
+        # pandas version. With pandas 3.x, .astype(str) keeps missing values as missing, so the imputer fills them; this
+        # is how the screening, the main benchmark (TOP-Gain, 14 established baselines, criteria) and the sensitivity
+        # study were run. With pandas 2.x (installed 2026-11-05), .astype(str) turned them into the string "nan", which
+        # became an extra dummy column (sick, cylinder-bands, porto-seguro, kick, KDDCup09_appetency). The mask below
+        # restores the pandas 3 behaviour under both versions.
+        cat_str = X_df[cat_cols].astype(str).astype(object)
+        cat_str = cat_str.mask(X_df[cat_cols].isna().to_numpy(), np.nan)
+        cat_imp = SimpleImputer(strategy="most_frequent", missing_values=np.nan)
+        X_df[cat_cols] = cat_imp.fit_transform(cat_str)
         # (TOPG amendment 2026-10-13) sparse float32 dummies: high-cardinality categoricals (e.g. KDDCup09,
         # >70,000 dummy columns) would otherwise need tens of GB as a dense float64 frame. Values are identical.
         X_df = pd.get_dummies(X_df, columns=cat_cols, drop_first=True, dtype=np.float32, sparse=True)
