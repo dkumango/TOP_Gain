@@ -1,0 +1,11 @@
+# Second environment (Python 3.12) for the bridges topg_powershap_bridge.py and topg_seqatt_bridge.py.
+# Powershap needs Python <= 3.13, and the official Sequential Attention code needs Keras 2 (tf_keras).
+# Versions used for the paper (Python 3.12.6):
+powershap==0.1.0.1
+catboost==1.2.10
+shap==0.45.1
+tensorflow==2.16.2
+tf-keras==2.16.0
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
