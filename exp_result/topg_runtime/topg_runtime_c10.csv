@@ -398,7 +398,7 @@ pc1,21,887,Powershap,10,8.65324699995108,,I;lOBlank;locCodeAndComment;uniq_Op;D;
 kc2,21,417,STG,10,1.4238389998208731,,uniq_Opnd;i;loc;total_Opnd;ev(g);b;lOBlank;lOComment;n;v(g)
 kc2,21,417,Sequential Attention,10,17.664797599893063,,v(g);uniq_Opnd;lOComment;ev(g);lOCodeAndComment;b;uniq_Op;i;l;lOBlank
 kc2,21,417,Powershap,10,8.004262000089511,,total_Opnd;i;uniq_Opnd;total_Op;lOBlank;loc;b;v;n;ev(g)
-kc1,21,1200,STG,10,1.8327593000140041,,uniq_Op;d;i;total_Opnd;uniq_Opnd;n;lOBlank;b;loc;l
+kc1,21,1200,STG,10,1.832759300014004,,uniq_Op;d;i;total_Opnd;uniq_Opnd;n;lOBlank;b;loc;l
 kc1,21,1200,Sequential Attention,10,16.603990300092846,,v(g);uniq_Opnd;locCodeAndComment;lOComment;d;l;b;i;iv(g);ev(g)
 kc1,21,1200,Powershap,10,8.592230299953371,,i;v;d;lOCode;e;l;t;loc;b;total_Op
 jm1,21,1200,STG,10,1.8406654000282288,,loc;i;lOBlank;uniq_Opnd;v(g);branchCount;n;ev(g);iv(g);b
@@ -407,30 +407,27 @@ jm1,21,1200,Powershap,10,8.908155400073156,,loc;i;d;locCodeAndComment;uniq_Opnd;
 steel-plates-fault,27,1200,STG,10,2.0021689999848604,,V14;V23;V11;V17;V1;V10;V12;V13;V16;V24
 steel-plates-fault,27,1200,Sequential Attention,10,16.63086699997075,,V23;V13;V11;V17;V14;V10;V2;V16;V25;V9
 steel-plates-fault,27,1200,Powershap,10,25.976285699987784,,V11;V14;V25;V17;V20;V13;V9;V12;V16;V15
-churn,29,1200,STG,10,1.8633920999709517,,total_day_minutes;number_customer_service_calls_4;international_plan_1;number_customer_service_calls_5;number_customer_service_calls_6;total_eve_minutes;total_eve_charge;voice_mail_plan_1;total_day_charge;number_vmail_messages
+churn,29,1200,STG,10,1.863392099970952,,total_day_minutes;number_customer_service_calls_4;international_plan_1;number_customer_service_calls_5;number_customer_service_calls_6;total_eve_minutes;total_eve_charge;voice_mail_plan_1;total_day_charge;number_vmail_messages
 churn,29,1200,Sequential Attention,10,16.273357100086287,,number_customer_service_calls_3;total_day_minutes;number_customer_service_calls_5;number_customer_service_calls_4;international_plan_1;total_eve_charge;voice_mail_plan_1;total_night_charge;total_intl_charge;total_intl_calls
-churn,29,1200,Powershap,10,10.073215099982917,,total_day_minutes;total_day_charge;international_plan_1;number_customer_service_calls_4;total_intl_calls;number_vmail_messages;total_eve_minutes;total_eve_charge;number_customer_service_calls_5;total_night_charge
-sick,31,1200,STG,10,1.5720964001957327,,T3;referral_source_other;referral_source_SVI;FTI;TSH;TT4;T4U;query_hypothyroid_t;goitre_t;sick_t;thyroid_surgery_t;age;TT4_measured_t;referral_source_SVHD;query_hyperthyroid_t
-sick,31,1200,Sequential Attention,10,16.177284399978817,,TSH_measured_t;T3;referral_source_other;query_hypothyroid_t;T4U;FTI;sick_t;sex_M;TSH;goitre_t;thyroid_surgery_t;age;referral_source_SVHC;T3_measured_t;query_on_thyroxine_t
-sick,31,1200,Powershap,10,7.663967000087723,,T3;referral_source_SVI;FTI;referral_source_other;TSH;TT4;T4U;age;T3_measured_t;on_thyroxine_t;sex_M;query_hypothyroid_t;sick_t;referral_source_SVHC;FTI_measured_t
-wdbc,30,455,STG,10,1.3424054998904467,,V24;V22;V28;V8;V21;V25;V29;V27;V11;V1;V16;V23;V2;V4;V7
+churn,29,1200,Powershap,10,10.073215099982916,,total_day_minutes;total_day_charge;international_plan_1;number_customer_service_calls_4;total_intl_calls;number_vmail_messages;total_eve_minutes;total_eve_charge;number_customer_service_calls_5;total_night_charge
+wdbc,30,455,STG,10,1.3424054998904469,,V24;V22;V28;V8;V21;V25;V29;V27;V11;V1;V16;V23;V2;V4;V7
 wdbc,30,455,Sequential Attention,10,17.013109099818394,,V23;V25;V2;V29;V22;V11;V16;V7;V28;V14;V30;V20;V17;V12;V6
 wdbc,30,455,Powershap,10,11.857907300116494,,V8;V28;V24;V21;V27;V14;V23;V22;V2;V7;V25;V4;V1;V3;V11
-GesturePhaseSegmentationProcessed,32,1200,STG,10,1.6137024001218379,,X28;X11;X26;X25;X5;X27;X8;X15;X2;X29;X30;X7;X31;X32;X9
+GesturePhaseSegmentationProcessed,32,1200,STG,10,1.613702400121838,,X28;X11;X26;X25;X5;X27;X8;X15;X2;X29;X30;X7;X31;X32;X9
 GesturePhaseSegmentationProcessed,32,1200,Sequential Attention,10,16.282586899818853,,X23;X26;X5;X8;X25;X15;X13;X24;X14;X7;X22;X30;X9;X12;X10
 GesturePhaseSegmentationProcessed,32,1200,Powershap,10,47.08036970021203,,X11;X28;X26;X5;X8;X27;X25;X16;X30;X12;X3;X29;X2;X19;X31
-satimage,36,1200,STG,10,1.6906991000287235,,D10attr;F12attr;F18attr;C3attr;D16attr;E11attr;A19attr;Fattr;E23attr;F24attr;D4attr;A7attr;C27attr;C9attr;C15attr
+satimage,36,1200,STG,10,1.6906991000287237,,D10attr;F12attr;F18attr;C3attr;D16attr;E11attr;A19attr;Fattr;E23attr;F24attr;D4attr;A7attr;C27attr;C9attr;C15attr
 satimage,36,1200,Sequential Attention,10,16.651256799930707,,E17attr;C15attr;Battr;Aattr;D10attr;D28attr;A19attr;D4attr;F12attr;F18attr;B20attr;A1attr;C21attr;Eattr;E29attr
 satimage,36,1200,Powershap,10,16.70728490012698,,E11attr;A19attr;F12attr;D16attr;C3attr;C15attr;Eattr;D10attr;D4attr;E23attr;A7attr;C27attr;D22attr;B20attr;F18attr
 pc3,37,1200,STG,10,1.5697403999511153,,LOC_BLANK;LOC_CODE_AND_COMMENT;MAINTENANCE_SEVERITY;PERCENT_COMMENTS;HALSTEAD_CONTENT;PARAMETER_COUNT;NUM_UNIQUE_OPERANDS;DECISION_DENSITY;CALL_PAIRS;NUMBER_OF_LINES;LOC_COMMENTS;ESSENTIAL_COMPLEXITY;NUM_OPERANDS;LOC_TOTAL;HALSTEAD_LENGTH
 pc3,37,1200,Sequential Attention,10,16.11183949979022,,HALSTEAD_LEVEL;LOC_BLANK;LOC_CODE_AND_COMMENT;NUM_OPERANDS;DESIGN_COMPLEXITY;CALL_PAIRS;PARAMETER_COUNT;DESIGN_DENSITY;HALSTEAD_CONTENT;MAINTENANCE_SEVERITY;HALSTEAD_DIFFICULTY;CONDITION_COUNT;DECISION_DENSITY;LOC_COMMENTS;LOC_EXECUTABLE
 pc3,37,1200,Powershap,10,8.783360400004312,,LOC_BLANK;HALSTEAD_CONTENT;PERCENT_COMMENTS;LOC_CODE_AND_COMMENT;PARAMETER_COUNT;MAINTENANCE_SEVERITY;NUM_UNIQUE_OPERANDS;NORMALIZED_CYLOMATIC_COMPLEXITY;CALL_PAIRS;HALSTEAD_VOLUME;LOC_COMMENTS;DECISION_DENSITY;NUMBER_OF_LINES;CYCLOMATIC_DENSITY;HALSTEAD_LEVEL
-pc4,37,1166,STG,10,1.6119226000737399,,LOC_CODE_AND_COMMENT;DECISION_DENSITY;LOC_COMMENTS;CYCLOMATIC_DENSITY;ESSENTIAL_COMPLEXITY;NORMALIZED_CYLOMATIC_COMPLEXITY;HALSTEAD_DIFFICULTY;BRANCH_COUNT;PERCENT_COMMENTS;CYCLOMATIC_COMPLEXITY;DESIGN_COMPLEXITY;MAINTENANCE_SEVERITY;LOC_BLANK;EDGE_COUNT;NUMBER_OF_LINES
+pc4,37,1166,STG,10,1.61192260007374,,LOC_CODE_AND_COMMENT;DECISION_DENSITY;LOC_COMMENTS;CYCLOMATIC_DENSITY;ESSENTIAL_COMPLEXITY;NORMALIZED_CYLOMATIC_COMPLEXITY;HALSTEAD_DIFFICULTY;BRANCH_COUNT;PERCENT_COMMENTS;CYCLOMATIC_COMPLEXITY;DESIGN_COMPLEXITY;MAINTENANCE_SEVERITY;LOC_BLANK;EDGE_COUNT;NUMBER_OF_LINES
 pc4,37,1166,Sequential Attention,10,16.357760900165886,,HALSTEAD_LEVEL;DECISION_DENSITY;LOC_CODE_AND_COMMENT;LOC_COMMENTS;CYCLOMATIC_DENSITY;ESSENTIAL_COMPLEXITY;PARAMETER_COUNT;DESIGN_COMPLEXITY;PERCENT_COMMENTS;MAINTENANCE_SEVERITY;HALSTEAD_EFFORT;HALSTEAD_DIFFICULTY;LOC_BLANK;CALL_PAIRS;NUM_UNIQUE_OPERATORS
 pc4,37,1166,Powershap,10,8.979451399995014,,LOC_CODE_AND_COMMENT;CYCLOMATIC_DENSITY;PERCENT_COMMENTS;LOC_COMMENTS;DECISION_DENSITY;CALL_PAIRS;DECISION_COUNT;NORMALIZED_CYLOMATIC_COMPLEXITY;LOC_BLANK;CONDITION_COUNT;MAINTENANCE_SEVERITY;MODIFIED_CONDITION_COUNT;HALSTEAD_CONTENT;LOC_TOTAL;MULTIPLE_CONDITION_COUNT
-PhishingWebsites,38,1200,STG,10,1.5348471000324935,,URL_of_Anchor_0;URL_of_Anchor_1;SSLfinal_State_1;Prefix_Suffix_1;web_traffic_1;having_Sub_Domain_1;web_traffic_0;Links_in_tags_0;Google_Index_1;Links_in_tags_1;SFH_0;SFH_1;Request_URL_1;SSLfinal_State_0;having_IP_Address_1
+PhishingWebsites,38,1200,STG,10,1.5348471000324937,,URL_of_Anchor_0;URL_of_Anchor_1;SSLfinal_State_1;Prefix_Suffix_1;web_traffic_1;having_Sub_Domain_1;web_traffic_0;Links_in_tags_0;Google_Index_1;Links_in_tags_1;SFH_0;SFH_1;Request_URL_1;SSLfinal_State_0;having_IP_Address_1
 PhishingWebsites,38,1200,Sequential Attention,10,16.28681949991733,,Submitting_to_email_1;SSLfinal_State_1;web_traffic_0;Prefix_Suffix_1;having_Sub_Domain_1;Links_in_tags_0;Links_in_tags_1;URL_of_Anchor_0;URL_of_Anchor_1;Request_URL_1;SFH_0;SFH_1;Google_Index_1;Abnormal_URL_1;having_IP_Address_1
-PhishingWebsites,38,1200,Powershap,10,10.125129499938339,,SSLfinal_State_1;URL_of_Anchor_1;URL_of_Anchor_0;web_traffic_1;having_Sub_Domain_1;Prefix_Suffix_1;Links_in_tags_0;web_traffic_0;Links_in_tags_1;Google_Index_1;Request_URL_1;Domain_registeration_length_1;having_IP_Address_1;having_Sub_Domain_0;SFH_1
+PhishingWebsites,38,1200,Powershap,10,10.12512949993834,,SSLfinal_State_1;URL_of_Anchor_1;URL_of_Anchor_0;web_traffic_1;having_Sub_Domain_1;Prefix_Suffix_1;Links_in_tags_0;web_traffic_0;Links_in_tags_1;Google_Index_1;Request_URL_1;Domain_registeration_length_1;having_IP_Address_1;having_Sub_Domain_0;SFH_1
 qsar-biodeg,41,844,STG,10,1.5389019998256117,,V3;V38;V1;V37;V6;V7;V32;V34;V20;V22;V14;V40;V19;V10;V27;V8;V39;V33;V41;V25
 qsar-biodeg,41,844,Sequential Attention,10,16.375254499958828,,V23;V3;V34;V6;V37;V20;V19;V32;V7;V2;V38;V31;V8;V40;V29;V35;V12;V16;V28;V13
 qsar-biodeg,41,844,Powershap,10,10.214664299972355,,V36;V1;V38;V22;V39;V34;V12;V27;V15;V10;V13;V30;V2;V3;V37;V11;V8;V6;V5;V16
@@ -448,14 +445,11 @@ spambase,57,1200,Sequential Attention,10,16.113612700020894,,word_freq_000;word_
 spambase,57,1200,Powershap,10,10.066287100082263,,word_freq_hp;capital_run_length_average;char_freq_%21;word_freq_remove;char_freq_%24;word_freq_your;word_freq_george;word_freq_free;word_freq_edu;word_freq_our;capital_run_length_longest;word_freq_internet;word_freq_1999;capital_run_length_total;word_freq_you;word_freq_hpl;word_freq_000;word_freq_money;word_freq_re;word_freq_business
 ozone-level-8hr,72,1200,STG,10,1.7430998999625444,,V70;V41;V13;V56;V64;V2;V3;V40;V1;V42;V38;V11;V54;V61;V24;V59;V43;V53;V39;V55
 ozone-level-8hr,72,1200,Sequential Attention,10,16.28147100005299,,V23;V43;V56;V54;V13;V33;V19;V3;V70;V55;V64;V9;V22;V59;V17;V71;V38;V58;V11;V5
-ozone-level-8hr,72,1200,Powershap,10,15.508958399994299,,V13;V56;V1;V41;V61;V68;V53;V55;V33;V42;V2;V31;V40;V37;V43;V23;V3;V36;V66;V44
-mfeat-fourier,76,1200,STG,10,1.7376631000079215,,att2;att3;att7;att5;att76;att4;att74;att8;att73;att1;att9;att6;att13;att75;att14;att10;att71;att68;att72;att12
+ozone-level-8hr,72,1200,Powershap,10,15.5089583999943,,V13;V56;V1;V41;V61;V68;V53;V55;V33;V42;V2;V31;V40;V37;V43;V23;V3;V36;V66;V44
+mfeat-fourier,76,1200,STG,10,1.7376631000079217,,att2;att3;att7;att5;att76;att4;att74;att8;att73;att1;att9;att6;att13;att75;att14;att10;att71;att68;att72;att12
 mfeat-fourier,76,1200,Sequential Attention,10,16.255956000182778,,att23;att74;att14;att75;att70;att18;att10;att9;att4;att3;att26;att13;att5;att2;att19;att68;att8;att60;att40;att76
 mfeat-fourier,76,1200,Powershap,10,166.95579130016267,,att2;att74;att7;att73;att1;att76;att5;att6;att8;att3;att71;att9;att14;att13;att4;att10;att75;att69;att11;att18
-cylinder-bands,155,432,STG,10,1.5059219000395387,,press_815;solvent_type_nan;viscosity;grain_screened_no;wax;press_type_woodhoe70;type_on_cylinder_no;paper_mill_location_nan;customer_kmart;press_speed;current_density_33;unit_number;customer_woolworth;ESA_Voltage;current_density_35;caliper_0.2;customer_exxon;blade_pressure;current_density_40;ink_pct
-cylinder-bands,155,432,Sequential Attention,10,17.237296000123024,,paper_mill_location_northus;blade_mfg_nan;press_type_woodhoe70;ink_type_uncoated;current_density_35;ink_type_cover;type_on_cylinder_no;customer_woolworth;customer_woolwrth;customer_hanoverhse;blade_mfg_uddeholm;customer_exxon;caliper_0.167;press_815;customer_campingworld;customer_homeshopping;customer_sears;customer_abbeypress;customer_colortile;customer_casualliving
-cylinder-bands,155,432,Powershap,10,9.932080900063738,,grain_screened_no;press_type_woodhoe70;ESA_Voltage;press_speed;solvent_type_nan;viscosity;roller_durometer;ink_temperature;blade_mfg_nan;press_815;proof_cut;job_number;paper_mill_location_nan;anode_space_ratio;humifity;current_density_40;current_density_35;varnish_pct;hardener;unit_number
-nomao,145,1200,STG,10,1.9761613998562098,,V92_3;V1;V100_3;V6;V99;V90;V4;V98;V100_2;V61;V2;V91;V89;V25;V9;V59;V114;V60;V3;V79_3
+nomao,145,1200,STG,10,1.9761613998562093,,V92_3;V1;V100_3;V6;V99;V90;V4;V98;V100_2;V61;V2;V91;V89;V25;V9;V59;V114;V60;V3;V79_3
 nomao,145,1200,Sequential Attention,10,16.359564600046724,,V71_3;V1;V92_3;V25;V98;V79_3;V40_2;V90;V16_3;V42;V5;V83;V40_3;V24_2;V63_3;V107;V110;V102;V33;V96_2
 nomao,145,1200,Powershap,10,11.236124799819663,,V6;V90;V100_3;V4;V92_3;V1;V98;V99;V3;V2;V97;V89;V91;V59;V60;V62;V7_2;V113;V105;V5
 madelon,500,1200,STG,10,2.9785110999364406,,V476;V242;V425;V499;V497;V446;V59;V379;V139;V365;V309;V299;V89;V119;V392;V109;V8;V198;V49;V200
@@ -467,3 +461,9 @@ Internet-Advertisements,1558,1200,Powershap,10,11.634577800054103,,width;url.ads
 Bioresponse,1776,1200,STG,10,2.6921842000447214,,D27;D959;D961;D101;D174;D225;D1371;D998;D985;D996;D1258;D1059;D81;D1034;D59;D954;D1037;D992;D603;D52
 Bioresponse,1776,1200,Sequential Attention,10,17.22271650005132,,D274;D27;D954;D808;D1371;D144;D1746;D1259;D959;D597;D273;D231;D939;D649;D158;D955;D961;D327;D790;D985
 Bioresponse,1776,1200,Powershap,10,44.5750829000026,,D27;D959;D78;D469;D10;D117;D741;D5;D20;D201;D51;D88;D101;D954;D11;D26;D66;D182;D933;D911
+sick,30,1200,STG,10,1.5960819999454543,,T3;referral_source_other;referral_source_SVI;TSH;FTI;query_hypothyroid_t;T4U;TT4;goitre_t;sick_t;thyroid_surgery_t;query_on_thyroxine_t;lithium_t;TT4_measured_t;referral_source_SVHD
+sick,30,1200,Sequential Attention,10,16.15517650009133,,T3_measured_t;T3;referral_source_other;FTI;query_hypothyroid_t;sick_t;goitre_t;TSH;thyroid_surgery_t;on_thyroxine_t;sex_M;TT4;FTI_measured_t;query_on_thyroxine_t;lithium_t
+sick,30,1200,Powershap,10,7.797058600001037,,T3;referral_source_SVI;FTI;referral_source_other;TSH;TT4;T4U;age;sick_t;query_hypothyroid_t;on_thyroxine_t;T3_measured_t;sex_M;FTI_measured_t;referral_source_SVHC
+cylinder-bands,143,432,STG,10,1.4697274999925867,,wax;press_speed;press_815;unit_number;varnish_pct;viscosity;current_density_33;ESA_Voltage;customer_kmart;type_on_cylinder_yes;customer_woolworth;caliper_0.2;customer_tvguide;customer_woolwrth;press_type_woodhoe70;current_density_40;roughness;paper_type_super;plating_tank_1911;ink_type_uncoated
+cylinder-bands,143,432,Sequential Attention,10,17.062495100079104,,caliper_0.217;ESA_Voltage;press_type_woodhoe70;caliper_0.300;caliper_0.200;press_821;unit_number;customer_woolworth;roller_durometer;customer_woolwrth;current_density_40;type_on_cylinder_yes;customer_hanoverhse;blade_mfg_uddeholm;paper_type_super;customer_exxon;viscosity;wax;proof_on_ctd_ink_yes;caliper_0.333
+cylinder-bands,143,432,Powershap,10,9.454481399967335,,roller_durometer;ESA_Voltage;press_speed;press_type_woodhoe70;varnish_pct;ink_temperature;viscosity;press_815;current_density_40;proof_cut;ink_pct;hardener;humifity;anode_space_ratio;job_number;type_on_cylinder_yes;ink_type_uncoated;unit_number;paper_mill_location_northus;solvent_pct
