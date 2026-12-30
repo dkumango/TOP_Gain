@@ -1,0 +1,11 @@
+TOPG,net,random
+E,I,total_Op
+lOBlank,lOComment,lOBlank
+lOComment,D,locCodeAndComment
+I,lOBlank,B
+locCodeAndComment,V,uniq_Opnd
+uniq_Opnd,total_Opnd,loc
+N,iv(G),ev(g)
+T,T,D
+total_Opnd,E,T
+L,uniq_Opnd,E

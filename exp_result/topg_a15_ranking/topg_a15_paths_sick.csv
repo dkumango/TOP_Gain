@@ -1,0 +1,11 @@
+TOPG,net,random
+T3,T3,T3
+referral_source_other,referral_source_other,on_thyroxine_t
+FTI,FTI,sex_M
+TSH,hypopituitary_t,query_hypothyroid_t
+TT4,TSH,query_on_thyroxine_t
+referral_source_SVI,FTI_measured_t,referral_source_SVHD
+lithium_t,referral_source_SVHC,TT4
+sex_M,I131_treatment_t,goitre_t
+I131_treatment_t,tumor_t,pregnant_t
+pregnant_t,thyroid_surgery_t,psych_t

@@ -1,0 +1,11 @@
+TOPG,net,random
+char_freq_%21,char_freq_%21,word_freq_address
+char_freq_%24,word_freq_remove,word_freq_our
+word_freq_remove,char_freq_%24,word_freq_internet
+capital_run_length_average,capital_run_length_average,word_freq_addresses
+word_freq_free,word_freq_hp,word_freq_415
+word_freq_hp,word_freq_free,word_freq_mail
+word_freq_your,word_freq_george,char_freq_%21
+capital_run_length_total,word_freq_your,word_freq_receive
+capital_run_length_longest,capital_run_length_total,word_freq_hp
+word_freq_edu,word_freq_edu,word_freq_remove

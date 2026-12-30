@@ -1,0 +1,11 @@
+TOPG,net,random
+total_Opnd,total_Opnd,total_Opnd
+lOBlank,ev(g),lOComment
+ev(g),lOCodeAndComment,total_Op
+b,lOCode,b
+i,n,v
+l,e,t
+t,i,lOCode
+lOCodeAndComment,lOComment,branchCount
+uniq_Opnd,branchCount,iv(g)
+iv(g),t,d

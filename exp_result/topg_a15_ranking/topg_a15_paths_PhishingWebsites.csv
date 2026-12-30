@@ -1,0 +1,11 @@
+TOPG,net,random
+SSLfinal_State_1,SSLfinal_State_1,having_Sub_Domain_1
+web_traffic_1,Prefix_Suffix_1,web_traffic_0
+URL_of_Anchor_1,web_traffic_1,Links_pointing_to_page_0
+URL_of_Anchor_0,URL_of_Anchor_1,Prefix_Suffix_1
+having_Sub_Domain_1,URL_of_Anchor_0,Favicon_1
+Prefix_Suffix_1,web_traffic_0,URL_of_Anchor_0
+web_traffic_0,having_Sub_Domain_1,SFH_0
+Domain_registeration_length_1,SSLfinal_State_0,SSLfinal_State_1
+double_slash_redirecting_1,having_Sub_Domain_0,having_At_Symbol_1
+Links_in_tags_0,on_mouseover_1,having_IP_Address_1
