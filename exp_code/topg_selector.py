@@ -117,6 +117,8 @@ def _worker_eval_single(
 
     if objective_mode == "g1_only":
         gain = g1
+    elif objective_mode == "sign":      # net sign count (amendment A15, part 3)
+        gain = float(np.average(np.sign(delta), weights=weights_eval))
     else:
         gain = alpha * g1 - beta * g2
 

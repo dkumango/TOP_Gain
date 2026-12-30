@@ -13,6 +13,9 @@ One setting is changed at a time from the default (T = 40 trees, maximum depth 5
   Part D (amendment A13, CC18, repeats 1-3): TOP-Gain-Agg, subsample aggregation of default TOP-Gain
          (B = 5 stratified 50% subsamples, truncated Borda count); outputs in exp_result/topg_e3_agg/
 
+  Part E (amendment A15, CC18, repeats 1-3): the wrapper with the net sign count as criterion (T = 40);
+         outputs in exp_result/topg_a15_sign/
+
 Everything else (folds, K grid, imputation, four classifiers, seeds) is exactly as in topg_run_cc18.py; the
 default TOPG results are taken from the main benchmark files.
 
@@ -35,9 +38,10 @@ import topg_run_wrapper_baselines as w  # noqa: E402
 
 OUT = HERE.parent / "exp_result" / "topg_sensitivity"
 SCREEN = {"A": rc.SCREEN, "B": HERE.parent / "exp_result" / "topg_dataset_screening" / "topg_screening_amlb.csv",
-          "C": rc.SCREEN, "D": rc.SCREEN}
+          "C": rc.SCREEN, "D": rc.SCREEN, "E": rc.SCREEN}
 OUT_C = HERE.parent / "exp_result" / "topg_e1_netgain_T"
 OUT_D = HERE.parent / "exp_result" / "topg_e3_agg"
+OUT_E = HERE.parent / "exp_result" / "topg_a15_sign"
 AGG_B, AGG_FRACTION = 5, 0.5          # fixed a priori (A13)
 SENS = {
     "A": {"TOPG T=20": dict(surrogate_estimators=20), "TOPG T=80": dict(surrogate_estimators=80),
@@ -47,8 +51,9 @@ SENS = {
     "C": {"Net probability gain T=80": dict(surrogate_estimators=80),
           "Net probability gain T=160": dict(surrogate_estimators=160)},
     "D": {"TOPG-Agg": {}},
+    "E": {"OOB sign count": dict(objective_mode="sign")},
 }
-ALL = {**SENS["A"], **SENS["B"], **SENS["C"], **SENS["D"]}
+ALL = {**SENS["A"], **SENS["B"], **SENS["C"], **SENS["D"], **SENS["E"]}
 _orig_select = rc.select
 
 
@@ -101,11 +106,11 @@ def select(method, X_tr, y_tr, max_k, seed):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--part", choices=["A", "B", "C", "D"], required=True)
+    ap.add_argument("--part", choices=["A", "B", "C", "D", "E"], required=True)
     ap.add_argument("--datasets", nargs="+", default=None)
     args = ap.parse_args()
     rc.select = select
-    rc.OUT = {"C": OUT_C, "D": OUT_D}.get(args.part, OUT)
+    rc.OUT = {"C": OUT_C, "D": OUT_D, "E": OUT_E}.get(args.part, OUT)
     rc.OUT.mkdir(parents=True, exist_ok=True)
     scr = pd.read_csv(SCREEN[args.part])
     eligible = scr[scr["eligible"]].sort_values("P_used")

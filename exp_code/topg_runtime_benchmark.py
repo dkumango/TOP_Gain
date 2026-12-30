@@ -26,8 +26,11 @@ Recorded per (dataset, method): wall-clock seconds of the selector call; for var
 R-internal fitting time (without the CSV bridge); the selected list, to check that the worker count does
 not change any selection.
 
+A13 (added 2026-11-26): TOP-Gain-Agg (subsample aggregation, topg_run_sensitivity.topg_agg) is re-timed together with
+TOP-Gain and Powershap in one session:  --methods TOPG TOPG-Agg Powershap --outdir exp_result/topg_e3_runtime
+
 Usage (from the exp_code folder):  python topg_runtime_benchmark.py --cores 10 ; python topg_runtime_benchmark.py --cores 1
-Outputs: exp_result/topg_runtime/topg_runtime_c<cores>.csv (resumable)
+Outputs: exp_result/topg_runtime/topg_runtime_c<cores>.csv (resumable; --outdir changes the folder)
 """
 from __future__ import annotations
 
@@ -39,6 +42,7 @@ _ap = argparse.ArgumentParser()
 _ap.add_argument("--cores", type=int, required=True)
 _ap.add_argument("--datasets", nargs="+", default=None)
 _ap.add_argument("--methods", nargs="+", default=None)
+_ap.add_argument("--outdir", default=None)
 ARGS = _ap.parse_args()
 if ARGS.cores == 1:  # must be set before numpy / sklearn are imported
     for _v in ["OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "NUMEXPR_NUM_THREADS"]:
@@ -68,6 +72,19 @@ METHODS = ["TOPG"] + list(rc.PY_BASELINES)
 
 
 def select(method, X_tr, y_tr, max_k, cores):
+    if method == "TOPG-Agg":
+        import topg_run_sensitivity as rs
+        return rs.topg_agg(X_tr, y_tr, max_k, SEED, n_jobs=cores)
+    if method.startswith(("TOPG T=", "Net gain T=")):      # A15, part 2: number of trees
+        trees = int(method.split("=")[1])
+        kw = dict(max_features=max_k, surrogate_estimators=trees, random_state=SEED, use_oob=True, n_jobs=cores)
+        if method.startswith("TOPG"):
+            sel = w.SRAFSAblation(**kw, **w.VARIANTS["M6"][1])
+        else:
+            sel = w.OOBAccuracyWrapper(criterion=w.VARIANTS["M9"][1]["_criterion"], enable_g4_g3=False,
+                                       enable_class_weight=False, enable_smoothing=False, pair_search=False,
+                                       min_g4=0.0, objective_mode="g1_only", **kw)
+        return list(sel.fit(X_tr, y_tr).selected_features_)[:max_k]
     if method == "TOPG":
         _, params = w.VARIANTS["M6"]
         sel = w.SRAFSAblation(max_features=max_k, surrogate_estimators=w.SURROGATE_TREES, random_state=SEED,
@@ -81,8 +98,9 @@ def select(method, X_tr, y_tr, max_k, cores):
 def main():
     cores = ARGS.cores
     methods = ARGS.methods or METHODS
-    OUT.mkdir(parents=True, exist_ok=True)
-    out_csv = OUT / f"topg_runtime_c{cores}.csv"
+    out = Path(ARGS.outdir) if ARGS.outdir else OUT
+    out.mkdir(parents=True, exist_ok=True)
+    out_csv = out / f"topg_runtime_c{cores}.csv"
     done = pd.read_csv(out_csv) if out_csv.exists() else pd.DataFrame(columns=["dataset", "method"])
     have = set(zip(done["dataset"], done["method"]))
     print(f"cores={cores}; {platform.processor()}; logical CPUs {os.cpu_count()}; Python {platform.python_version()}")
